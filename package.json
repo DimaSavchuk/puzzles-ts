@@ -22,5 +22,8 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
   }
 }
