@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <h1>Найбільший однорядний цифровий пазл</h1>
+
+    <input type="file" id="fileInput" accept=".txt" />
+
+    <div id="loader" hidden>
+      <div class="spinner"></div>
+      <p>Прорахунок послідовності...</p>
+    </div>
+
+    <section id="output" class="result">
+      <div class="result-count">
+        <span>Довжина послідовності</span>
+        <strong id="pathLength">0</strong>
+      </div>
+
+      <div class="result-block">
+        <h3>Найдовша послідовність</h3>
+        <div id="longestPath" class="path"></div>
+        <div id="correctData" class="combined"></div>
+      </div>
+    </section>
+
+    <p id="errorMessage"></p>
+
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>
