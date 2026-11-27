@@ -1,5 +1,5 @@
 import { algoritn, buildGraph, findLongestPath } from "./algoritm.js";
-import { correctFormatData } from "./correctFormat.js";
+import { correctFormatData, sequLenght } from "./correctFormat.js";
 import { fileReader } from "./fileReader.js";
 import { parseData } from "./parser.js";
 import { outputResult } from "./output.js";
@@ -37,8 +37,9 @@ fileInput.addEventListener("change", async () => {
 
     const findLongest = findLongestPath(graph);
     const correctData = correctFormatData(findLongest);
+    const lengthSequ = sequLenght(correctData);
 
-    outputResult(findLongest, correctData);
+    outputResult(findLongest, correctData, lengthSequ);
   } catch (err) {
     output.hidden = true;
     if (err instanceof Error) {

@@ -11,3 +11,7 @@ export function correctFormatData(graph: string[]): string {
   }
   return correctFormatGraph;
 }
+
+export function sequLenght(correctData: string): number {
+  return correctData.replace(/[()]/g, "").length;
+}
